@@ -150,7 +150,6 @@ Transform:
   m_Children:
   - {fileID: 2102992498}
   - {fileID: 673094944}
-  - {fileID: 583780074}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &42704229
@@ -505,13 +504,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 583780073}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 10.47046, y: 1.97823, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1752390400}
-  m_Father: {fileID: 29779940}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &614659589
 GameObject:
@@ -832,7 +831,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &673094944
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1074,11 +1073,11 @@ MonoBehaviour:
   startScreenPos: {fileID: 42704230}
   saveSelectPos: {fileID: 1243512143}
   mainOptionsPos: {fileID: 2102992498}
-  optionsPanelPos: {fileID: 0}
+  optionsPanelPos: {fileID: 1752390400}
   startUICanvas: {fileID: 1279648781}
-  saveSelectUICanvas: {fileID: 0}
-  mainOptionsUICanvas: {fileID: 0}
-  optionsPanelUICanvas: {fileID: 0}
+  saveSelectUICanvas: {fileID: 1160940328}
+  mainOptionsUICanvas: {fileID: 673094943}
+  optionsPanelUICanvas: {fileID: 1752390399}
   mainBearSlider: {fileID: 80074959}
   normalBearSlider: {fileID: 1070639461}
 --- !u!4 &805851379
@@ -1090,7 +1089,7 @@ Transform:
   m_GameObject: {fileID: 805851377}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.5547, y: 4.11712, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1470,7 +1469,7 @@ Transform:
   m_GameObject: {fileID: 1127248483}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 18.2, y: 10.41, z: -10}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1551,7 +1550,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1160940329
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2607,4 +2606,5 @@ SceneRoots:
   - {fileID: 632396137}
   - {fileID: 1274167839}
   - {fileID: 29779940}
+  - {fileID: 583780074}
   - {fileID: 2074106430}

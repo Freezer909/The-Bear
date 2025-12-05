@@ -1,27 +1,29 @@
 using UnityEngine;
 
-// Smoothly moves the camera towards a target position.
+// Smoothly moves the camera towards a target position, BUT locks the Z-axis.
 public class CameraMover : MonoBehaviour
 {
-    // The speed of the camera movement (can be adjusted by MenuFlow)
     public float speed = 3f;
     private Vector3 targetPos;
+    private float fixedZ; // Variable to store the camera's correct Z depth
 
     void Start()
     {
-        // Initialize target position to current position
+        // 1. Remember the Z position the camera starts at (usually -10)
+        fixedZ = transform.position.z;
+
         targetPos = transform.position;
     }
 
     void Update()
     {
-        // Smooth interpolation towards the target position
         transform.position = Vector3.Lerp(transform.position, targetPos, Time.deltaTime * speed);
     }
 
-    // Public method to set a new target position
     public void MoveTo(Vector3 pos)
     {
-        targetPos = pos;
+        // 2. When setting the target, use the passed X and Y, 
+        // but force the Z to be the original fixedZ.
+        targetPos = new Vector3(pos.x, pos.y, fixedZ);
     }
 }
