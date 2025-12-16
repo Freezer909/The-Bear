@@ -1,6 +1,7 @@
-using UnityEngine;
 using DG.Tweening;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class MenuManager : MonoBehaviour
 {
@@ -22,6 +23,7 @@ public class MenuManager : MonoBehaviour
         {
             panelHolder.anchoredPosition = -initialPanel.anchoredPosition;
         }
+
     }
 
     public void GoToPanel(RectTransform targetPanel)
