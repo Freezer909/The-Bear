@@ -4,4 +4,4 @@ public static class CharacterDataBridge
     public static int Health;
     public static float Speed;
     public static float Damage;
-}
+} 
