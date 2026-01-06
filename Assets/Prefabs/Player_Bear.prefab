@@ -168,7 +168,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 11.49708, y: 4.88103, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.5, y: 1.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 401639326122919998}
@@ -322,5 +322,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 463f3cd75f37e1b44b9e861dcb9e7922, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStatsManager
+  currentSpeed: 0
+  currentDamage: 0
+  currentHealth: 0
   heartPrefab: {fileID: 3915579113680572023, guid: f0bd0a3e43a95f945b9c96e222e886e2, type: 3}
   heartContainer: {fileID: 0}
