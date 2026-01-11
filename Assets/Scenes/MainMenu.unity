@@ -1072,7 +1072,7 @@ MonoBehaviour:
   charName: The Bear
   characterID: Bear
   health: 3
-  speed: 20
+  speed: 10
   damage: 20
   isUnlocked: 1
   heartPrefab: {fileID: 342145527}
